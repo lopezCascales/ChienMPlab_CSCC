@@ -1,4 +1,4 @@
-# cSCC scRNA-seq — FMC vs SMC (6 pacientes)
+# cSCC scRNA-seq FMC vs SMC (6 pacientes)
 
 Pipeline de análisis de células de carcinoma escamoso cutáneo (cSCC) separadas por velocidad de migración: **FMC** (*fast-migrating cells*, `fast`) frente a **SMC** (*slow-migrating cells*, `slow`).
 
